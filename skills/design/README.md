@@ -2,7 +2,7 @@
 
 UI/UX design, design systems, and visual design.
 
-**150 skills** in this category.
+**149 skills** in this category.
 
 | Skill | Description |
 |-------|-------------|
@@ -78,7 +78,7 @@ UI/UX design, design systems, and visual design.
 | [Hig Foundations](hig-foundations/SKILL.md) | Apple Human Interface Guidelines design foundations. |
 | [Hig Project Context](hig-project-context/SKILL.md) | Create or update a shared Apple design context document that other HIG skills use to tailor guidance. |
 | [Hooked Ux](hooked-ux/SKILL.md) | Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions "users aren''t coming back", "engagement loops", "habit formation"... |
-| [Imagen](imagen/SKILL.md) | | |
+| [Imagen](imagen/SKILL.md) | \| |
 | [Incident Runbook Templates](incident-runbook-templates/SKILL.md) | Create structured incident response runbooks with step-by-step procedures, escalation paths, and recovery actions. Use when building runbooks, responding to incidents, or establishing incident resp... |
 | [Inventory Demand Planning](inventory-demand-planning/SKILL.md) | Codified expertise for demand forecasting, safety stock optimisation, replenishment planning, and promotional lift estimation at multi-location retailers. |
 | [Ios Hig Design](ios-hig-design/SKILL.md) | Design native iOS interfaces following Apple Human Interface Guidelines. Use when the user mentions "iPhone app", "iPad layout", "SwiftUI", "UIKit", "Dynamic Island", "safe areas", or "HIG complian... |
@@ -133,7 +133,6 @@ UI/UX design, design systems, and visual design.
 | [System Design](system-design/SKILL.md) | Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues. Use when the user mentions "system design", "scale this", "high av... |
 | [Team Composition Analysis](team-composition-analysis/SKILL.md) | This skill should be used when the user asks to \\\"plan team structure", "determine hiring needs", "design org chart", "calculate compensation", "plan equity allocation", or requests... |
 | [Telegram Bot Builder](telegram-bot-builder/SKILL.md) | Expert in building Telegram bots that solve real problems - from simple automation to complex AI-powered bots. Covers bot architecture, the Telegram Bot API, user experience, monetization strategie... |
-| [Templates](app-builder/templates/SKILL.md) | Project scaffolding templates for new applications. Use when creating new projects from scratch. Contains 12 templates for various tech stacks. |
 | [Temporal Golang Pro](temporal-golang-pro/SKILL.md) | Use when building durable distributed systems with Temporal Go SDK. Covers deterministic workflow rules, mTLS worker configs, and advanced patterns. |
 | [Tool Design](tool-design/SKILL.md) | Build tools that agents can use effectively, including architectural reduction patterns |
 | [Top Design](top-design/SKILL.md) | Create award-winning, immersive web experiences at the level of Awwwards-featured agencies. Use when the user mentions "premium website", "portfolio site", "scroll animations", "Awwwards quality", ... |

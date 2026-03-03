@@ -2,14 +2,12 @@
 
 Game development, game engines, and interactive media.
 
-**210 skills** in this category.
+**200 skills** in this category.
 
 | Skill | Description |
 |-------|-------------|
 | [2D Games](2d-games/SKILL.md) | 2D game development principles. Sprites, tilemaps, physics, camera. |
-| [2D Games](game-development/2d-games/SKILL.md) | 2D game development principles. Sprites, tilemaps, physics, camera. |
 | [3D Games](3d-games/SKILL.md) | 3D game development principles. Rendering, shaders, physics, cameras. |
-| [3D Games](game-development/3d-games/SKILL.md) | 3D game development principles. Rendering, shaders, physics, cameras. |
 | [Aar](aar/SKILL.md) | After-Action Review—structured debrief asking what was expected, what happened, why the difference, and what next. Use after projects, launches, presentations, or any significant event. |
 | [Algolia Search](algolia-search/SKILL.md) | Expert patterns for Algolia search implementation, indexing strategies, React InstantSearch, and relevance tuning Use when: adding search to, algolia, instantsearch, search api, search functionality. |
 | [Algorithmic Art](algorithmic-art/SKILL.md) | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields,... |
@@ -43,8 +41,8 @@ Game development, game engines, and interactive media.
 | [Competitor Alternatives](competitor-alternatives/SKILL.md) | When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,' 'compa... |
 | [Comprehensive Review Pr Enhance](comprehensive-review-pr-enhance/SKILL.md) | You are a PR optimization expert specializing in creating high-quality pull requests that facilitate efficient code reviews. Generate comprehensive PR descriptions, automate review processes, and e... |
 | [Concise Planning](concise-planning/SKILL.md) | Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist. |
-| [Conductor Setup](conductor-setup/SKILL.md) | 'Initialize project with Conductor artifacts (product definition, |
-| [Conductor Validator](conductor-validator/SKILL.md) | 'Validates Conductor project artifacts for completeness, |
+| [Conductor Setup](conductor-setup/SKILL.md) | Initialize project with Conductor artifacts (product definition, |
+| [Conductor Validator](conductor-validator/SKILL.md) | Validates Conductor project artifacts for completeness, |
 | [Content Marketer](content-marketer/SKILL.md) | Elite content marketing strategist specializing in AI-powered content creation, omnichannel distribution, SEO optimization, and data-driven performance marketing. |
 | [Content Research Writer](content-research-writer/SKILL.md) | Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing p... |
 | [Context Driven Development](context-driven-development/SKILL.md) | Use this skill when working with Conductor's context-driven development methodology, managing project context artifacts, or understanding the relationship between product.md, tech-stack.md, and... |
@@ -90,15 +88,12 @@ Game development, game engines, and interactive media.
 | [Flowio](flowio/SKILL.md) | Parse FCS (Flow Cytometry Standard) files v2.0-3.1. Extract events as NumPy arrays, read metadata/channels, convert to CSV/DataFrame, for flow cytometry data preprocessing. |
 | [Framework Migration Deps Upgrade](framework-migration-deps-upgrade/SKILL.md) | You are a dependency management expert specializing in safe, incremental upgrades of project dependencies. Plan and execute dependency updates with minimal risk, proper testing, and clear migration pa |
 | [Game Art](game-art/SKILL.md) | Game art principles. Visual style selection, asset pipeline, animation workflow. |
-| [Game Art](game-development/game-art/SKILL.md) | Game art principles. Visual style selection, asset pipeline, animation workflow. |
 | [Game Audio](game-audio/SKILL.md) | Game audio principles. Sound design, music integration, adaptive audio systems. |
-| [Game Audio](game-development/game-audio/SKILL.md) | Game audio principles. Sound design, music integration, adaptive audio systems. |
-| [Game Design](game-development/game-design/SKILL.md) | Game design principles. GDD structure, balancing, player psychology, progression. |
 | [Game Development](game-development/SKILL.md) | Game development orchestrator. Routes to platform-specific skills based on project needs. |
 | [Game Engine](game-engine/SKILL.md) | Expert skill for building web-based game engines and games using HTML5, Canvas, WebGL, and JavaScript. Use when asked to create games, build game engines, implement game physics, handle collision d... |
 | [Godot 4 Migration](godot-4-migration/SKILL.md) | Specialized guide for migrating Godot 3.x projects to Godot 4 (GDScript 2.0), covering syntax changes, Tweens, and exports. |
 | [Godot Gdscript Patterns](godot-gdscript-patterns/SKILL.md) | Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learning GDScript best practices. |
-| [Google Calendar](google-calendar/SKILL.md) | | |
+| [Google Calendar](google-calendar/SKILL.md) | \| |
 | [Grafana Dashboards](grafana-dashboards/SKILL.md) | Create and manage production Grafana dashboards for real-time visualization of system and application metrics. Use when building monitoring dashboards, visualizing metrics, or creating operational ... |
 | [Gtars](gtars/SKILL.md) | High-performance toolkit for genomic interval analysis in Rust with Python bindings. Use when working with genomic regions, BED files, coverage tracks, overlap detection, tokenization for ML models... |
 | [Harness Writing](harness-writing/SKILL.md) | > |
@@ -133,11 +128,9 @@ Game development, game engines, and interactive media.
 | [Medchem](medchem/SKILL.md) | Medicinal chemistry filters. Apply drug-likeness rules (Lipinski, Veber), PAINS filters, structural alerts, complexity metrics, for compound prioritization and library filtering. |
 | [Mermaid Diagrams](mermaid-diagrams/SKILL.md) | Create diagrams and visualizations using Mermaid syntax. Use when generating flowcharts, sequence diagrams, class diagrams, entity-relationship diagrams, Gantt charts, or any visual documentation. ... |
 | [Mermaid Expert](mermaid-expert/SKILL.md) | Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures. Masters syntax for all diagram types and styling. |
-| [Mobile Games](game-development/mobile-games/SKILL.md) | Mobile game development principles. Touch input, battery, performance, app stores. |
 | [Molfeat](molfeat/SKILL.md) | Molecular featurization for ML (100+ featurizers). ECFP, MACCS, descriptors, pretrained models (ChemBERTa), convert SMILES to features, for QSAR and molecular ML. |
 | [Monorepo Architect](monorepo-architect/SKILL.md) | Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use PROACTIVELY for monorepo setup, |
 | [Multiplayer](multiplayer/SKILL.md) | Multiplayer game development principles. Architecture, networking, synchronization. |
-| [Multiplayer](game-development/multiplayer/SKILL.md) | Multiplayer game development principles. Architecture, networking, synchronization. |
 | [Negotiation](negotiation/SKILL.md) | Prepare and execute negotiations using tactical empathy, calibrated questions, and the Ackerman method. Use when the user mentions "salary negotiation", "contract terms", "handling objections", "mi... |
 | [Nft Standards](nft-standards/SKILL.md) | Implement NFT standards (ERC-721, ERC-1155) with proper metadata handling, minting strategies, and marketplace integration. Use when creating NFT contracts, building NFT marketplaces, or implementi... |
 | [Notion Research Documentation](notion-research-documentation/SKILL.md) | Searches across your Notion workspace, synthesizes findings from multiple pages, and creates comprehensive research documentation saved as new Notion pages. Turns scattered information into structu... |
@@ -146,7 +139,6 @@ Game development, game engines, and interactive media.
 | [One Page Marketing](one-page-marketing/SKILL.md) | Build a complete marketing plan covering the full customer journey from stranger to raving fan. Use when the user mentions "marketing plan", "target market", "USP", "lead nurture", "customer lifeti... |
 | [Ooda](ooda/SKILL.md) | OODA loop decision framework (Observe, Orient, Decide, Act). Use for complex decisions, problem-solving, unclear situations, or when someone is jumping to solutions without analysis. |
 | [Pc Games](pc-games/SKILL.md) | PC and console game development principles. Engine selection, platform features, optimization strategies. |
-| [Pc Games](game-development/pc-games/SKILL.md) | PC and console game development principles. Engine selection, platform features, optimization strategies. |
 | [Perf Baseline Manager](perf-baseline-manager/SKILL.md) | Use when managing perf baselines, consolidating results, or comparing versions. Ensures one baseline JSON per version. |
 | [Perf Benchmarker](perf-benchmarker/SKILL.md) | Use when running performance benchmarks, establishing baselines, or validating regressions with sequential runs. Enforces 60s minimum runs (30s only for binary search) and no parallel benchmarks. |
 | [Perplexity Search](perplexity-search/SKILL.md) | Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. This skill should be used when conducting web searches for current information, findin... |
@@ -189,9 +181,9 @@ Game development, game engines, and interactive media.
 | [Software Architecture](software-architecture/SKILL.md) | Guide for quality focused software architecture. This skill should be used when users want to write code, design architecture, analyze code, in any case that relates to software development. |
 | [Spark Optimization](spark-optimization/SKILL.md) | Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugging slow jobs, or scaling data processing pipelines. |
 | [Startup Analyst](startup-analyst/SKILL.md) | Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategic planning for early-stage companies. |
-| [Startup Business Analyst Business Case](startup-business-analyst-business-case/SKILL.md) | 'Generate comprehensive investor-ready business case document with |
-| [Startup Business Analyst Financial Projections](startup-business-analyst-financial-projections/SKILL.md) | 'Create detailed 3-5 year financial model with revenue, costs, cash |
-| [Startup Business Analyst Market Opportunity](startup-business-analyst-market-opportunity/SKILL.md) | 'Generate comprehensive market opportunity analysis with TAM/SAM/SOM |
+| [Startup Business Analyst Business Case](startup-business-analyst-business-case/SKILL.md) | Generate comprehensive investor-ready business case document with |
+| [Startup Business Analyst Financial Projections](startup-business-analyst-financial-projections/SKILL.md) | Create detailed 3-5 year financial model with revenue, costs, cash |
+| [Startup Business Analyst Market Opportunity](startup-business-analyst-market-opportunity/SKILL.md) | Generate comprehensive market opportunity analysis with TAM/SAM/SOM |
 | [Startup Financial Modeling](startup-financial-modeling/SKILL.md) | This skill should be used when the user asks to \\\"create financial projections", "build a financial model", "forecast revenue", "calculate burn rate", "estimate runway", "model cash flow", or... |
 | [Startup Metrics Framework](startup-metrics-framework/SKILL.md) | This skill should be used when the user asks about \\\"key startup metrics", "SaaS metrics", "CAC and LTV", "unit economics", "burn multiple", "rule of 40", "marketplace metrics", or requests... |
 | [Swot](swot/SKILL.md) | SWOT strategic analysis examining Strengths, Weaknesses, Opportunities, and Threats. Use for strategic planning, competitive analysis, career decisions, or evaluating opportunities. |
@@ -205,9 +197,7 @@ Game development, game engines, and interactive media.
 | [Update Plan](update-plan/SKILL.md) | Update an existing plan's status, todo list, and phase progress. Tracks what was done, updates completion status, and maintains the changelog. Use this skill during or after working on a plan phase... |
 | [Variant Analysis](variant-analysis/SKILL.md) | Find similar vulnerabilities and bugs across codebases using pattern-based analysis. Use when hunting bug variants, building CodeQL/Semgrep queries, analyzing security vulnerabilities, or performin... |
 | [Vr Ar](vr-ar/SKILL.md) | VR/AR development principles. Comfort, interaction, performance requirements. |
-| [Vr Ar](game-development/vr-ar/SKILL.md) | VR/AR development principles. Comfort, interaction, performance requirements. |
 | [Wardley](wardley/SKILL.md) | Wardley Mapping strategic analysis—map value chains against evolution to reveal build vs buy decisions and competitive dynamics. Use for technology strategy or investment decisions. |
-| [Web Games](game-development/web-games/SKILL.md) | Web browser game development principles. Framework selection, WebGPU, optimization, PWA. |
 | [Wiki Architect](wiki-architect/SKILL.md) | Analyzes code repositories and generates hierarchical documentation structures with onboarding guides. Use when the user wants to create a wiki, generate documentation, map a codebase structure, or... |
 | [Wiki Onboarding](wiki-onboarding/SKILL.md) | Generates two complementary onboarding guides \u2014 a Principal-Level architectural deep-dive and a Zero-to-Hero contributor walkthrough. Use when the user wants onboarding documentation fo... |
 | [Wiki Page Writer](wiki-page-writer/SKILL.md) | Generates rich technical documentation pages with dark-mode Mermaid diagrams, source code citations, and first-principles depth. Use when writing documentation, generating wiki pages, creating tech... |

@@ -1,17 +1,16 @@
-# Ai Ml Skills
+# AI/ML Skills
 
 Artificial intelligence, machine learning, and deep learning.
 
-**333 skills** in this category.
+**314 skills** in this category.
 
 | Skill | Description |
 |-------|-------------|
 | [Add Educational Comments](add-educational-comments/SKILL.md) | Add educational comments to the file specified, or prompt asking for file to comment if one is not provided. |
 | [Advanced Evaluation](advanced-evaluation/SKILL.md) | This skill should be used when the user asks to "implement LLM-as-judge", "compare model outputs", "create evaluation rubrics", "mitigate evaluation bias", or mentions direct scoring, pairwise comp... |
-| [Advanced Evaluation](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/advanced-evaluation/SKILL.md) | This skill should be used when the user asks to "implement LLM-as-judge", "compare model outputs", "create evaluation rubrics", "mitigate evaluation bias", or mentions direct scoring, pairwise comp... |
 | [Agent Evaluation](agent-evaluation/SKILL.md) | Evaluate and improve Claude Code commands, skills, and agents. Use when testing prompt effectiveness, validating context engineering choices, or measuring improvement quality. |
 | [Agent Framework Azure Ai Py](agent-framework-azure-ai-py/SKILL.md) | Build Azure AI Foundry agents using the Microsoft Agent Framework Python SDK (agent-framework-azure-ai). Use when creating persistent agents with AzureAIAgentsProvider, using hosted tools (code int... |
-| [Agent Governance](agent-governance/SKILL.md) | | |
+| [Agent Governance](agent-governance/SKILL.md) | \| |
 | [Agent Mail Automation](agent-mail-automation/SKILL.md) | Automate Agent Mail tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Agent Manager Skill](agent-manager-skill/SKILL.md) | Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling. |
 | [Agent Memory Mcp](agent-memory-mcp/SKILL.md) | A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions). |
@@ -21,7 +20,7 @@ Artificial intelligence, machine learning, and deep learning.
 | [Agent Tool Builder](agent-tool-builder/SKILL.md) | Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or costs 10x more tokens than necessar... |
 | [Agentfolio](agentfolio/SKILL.md) | Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory. |
 | [Agentic Actions Auditor](agentic-actions-auditor/SKILL.md) | Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Inference. Detects attack vectors where a... |
-| [Agentic Eval](agentic-eval/SKILL.md) | | |
+| [Agentic Eval](agentic-eval/SKILL.md) | \| |
 | [Agentql Automation](agentql-automation/SKILL.md) | Automate Agentql tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Agents V2 Py](agents-v2-py/SKILL.md) | Build container-based Foundry Agents with Azure AI Projects SDK (ImageBasedHostedAgentDefinition). Use when creating hosted agents with custom container images in Azure AI Foundry. |
 | [Agenty Automation](agenty-automation/SKILL.md) | Automate Agenty tasks via Rube MCP (Composio). Always search tools first for current schemas. |
@@ -83,12 +82,10 @@ Artificial intelligence, machine learning, and deep learning.
 | [Azure Storage Queue Py](azure-storage-queue-py/SKILL.md) | Azure Queue Storage SDK for Python. Use for reliable message queuing, task distribution, and asynchronous processing. |
 | [Azure Storage Queue Ts](azure-storage-queue-ts/SKILL.md) | Azure Queue Storage JavaScript/TypeScript SDK (@azure/storage-queue) for message queue operations. Use for sending, receiving, peeking, and deleting messages in queues. |
 | [Bdi Mental States](bdi-mental-states/SKILL.md) | This skill should be used when the user asks to "model agent mental states", "implement BDI architecture", "create belief-desire-intention models", "transform RDF to beliefs", "build cognitive agen... |
-| [Bdi Mental States](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/bdi-mental-states/SKILL.md) | This skill should be used when the user asks to "model agent mental states", "implement BDI architecture", "create belief-desire-intention models", "transform RDF to beliefs", "build cognitive agen... |
 | [Bgpt Paper Search](bgpt-paper-search/SKILL.md) | Search scientific papers and retrieve structured experimental data extracted from full-text studies via the BGPT MCP server. Returns 25+ fields per paper including methods, results, sample sizes, q... |
 | [Bigml Automation](bigml-automation/SKILL.md) | Automate Bigml tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Blockrun](blockrun/SKILL.md) | Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models (\\\"blockrun\\\", \\\"use grok\\\", \\\"use gpt\\\", \\\"da... |
 | [Bonsai Automation](bonsai-automation/SKILL.md) | Automate Bonsai tasks via Rube MCP (Composio). Always search tools first for current schemas. |
-| [Book Sft Pipeline](muratcankoylan__Agent-Skills-for-Context-Engineering/examples/book-sft-pipeline/SKILL.md) | This skill should be used when the user asks to "fine-tune on books", "create SFT dataset", "train style model", "extract ePub text", or mentions style transfer, LoRA training, book segmentation, o... |
 | [Boost Prompt](boost-prompt/SKILL.md) | Interactive prompt refinement workflow: interrogates scope, deliverables, constraints; copies final markdown to clipboard; never writes code. Requires the Joyride extension. |
 | [Brand Guidelines Anthropic](brand-guidelines-anthropic/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatt... |
 | [Breakdown Epic Pm](breakdown-epic-pm/SKILL.md) | Prompt for creating an Epic Product Requirements Document (PRD) for a new epic. This PRD will be used as input for generating a technical architecture specification. |
@@ -112,19 +109,13 @@ Artificial intelligence, machine learning, and deep learning.
 | [Codealive Context Engine](codealive-context-engine/SKILL.md) | Semantic code search and AI-powered codebase Q&A across indexed repositories. Use when understanding code beyond local files, exploring dependencies, discovering cross-project patterns, planning fe... |
 | [Codenavi](codenavi/SKILL.md) | Your pathfinder for navigating unknown codebases. Investigates with precision, implements surgically, and never assumes — if it doesn't know, it says so. Maintains a .notebook/ knowledge base that ... |
 | [Comprehensive Research Agent](comprehensive-research-agent/SKILL.md) | Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls |
-| [Comprehensive Research Agent](interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md) | Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls |
-| [Comprehensive Research Agent](muratcankoylan__Agent-Skills-for-Context-Engineering/examples/interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md) | Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls |
 | [Computer Use Agents](computer-use-agents/SKILL.md) | Build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typing text. Covers Anthropic's Computer Use, OpenAI's Operator/CUA, and open-so... |
 | [Computer Vision Expert](computer-vision-expert/SKILL.md) | SOTA Computer Vision Expert (2026). Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Language Models, and real-time spatial analysis. |
 | [Consult](consult/SKILL.md) | Cross-tool AI consultation. Use when user asks to 'consult gemini', 'ask codex', 'get second opinion', 'cross-check with claude', 'consult another AI', 'ask opencode', 'copilot opinion', or wants a... |
 | [Context Compression](context-compression/SKILL.md) | Design and evaluate compression strategies for long-running sessions |
-| [Context Compression](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/context-compression/SKILL.md) | This skill should be used when the user asks to "compress context", "summarize conversation history", "implement compaction", "reduce token usage", or mentions context compression, structured summa... |
 | [Context Degradation](context-degradation/SKILL.md) | Recognize patterns of context failure: lost-in-middle, poisoning, distraction, and clash |
-| [Context Degradation](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/context-degradation/SKILL.md) | This skill should be used when the user asks to "diagnose context problems", "fix lost-in-middle issues", "debug agent failures", "understand context poisoning", or mentions context degradation, at... |
 | [Context Engineering](context-engineering/SKILL.md) | Understand the components, mechanics, and constraints of context in agent systems. Use when writing, editing, or optimizing commands, skills, or sub-agents prompts. |
 | [Context Fundamentals](context-fundamentals/SKILL.md) | Understand what context is, why it matters, and the anatomy of context in agent systems |
-| [Context Fundamentals](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/context-fundamentals/SKILL.md) | This skill should be used when the user asks to "understand context", "explain context windows", "design agent architecture", "debug context issues", "optimize context usage", or discusses context ... |
-| [Context Optimization](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/context-optimization/SKILL.md) | This skill should be used when the user asks to "optimize context", "reduce token costs", "improve context efficiency", "implement KV-cache optimization", "partition context", or mentions context l... |
 | [Context Window Management](context-window-management/SKILL.md) | Strategies for managing LLM context windows including summarization, trimming, routing, and avoiding context rot Use when: context window, token limit, context management, context engineering, long... |
 | [Conversation Memory](conversation-memory/SKILL.md) | Persistent memory systems for LLM conversations including short-term, long-term, and entity-based memory Use when: conversation memory, remember, memory persistence, long-term memory, chat history. |
 | [Convert Plaintext To Md](convert-plaintext-to-md/SKILL.md) | Convert a text-based document to markdown following instructions from prompt, or if a documented option is passed, follow the instructions for that option. |
@@ -147,7 +138,6 @@ Artificial intelligence, machine learning, and deep learning.
 | [Deepchem](deepchem/SKILL.md) | Molecular ML with diverse featurizers and pre-built datasets. Use for property prediction (ADMET, toxicity) with traditional ML or GNNs when you want extensive featurization options and MoleculeNet... |
 | [Devcontainer Setup](devcontainer-setup/SKILL.md) | Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. Use when adding devcontainer support to a project, setting up isolated development e... |
 | [Diffdock](diffdock/SKILL.md) | Diffusion-based molecular docking. Predict protein-ligand binding poses from PDB/SMILES, confidence scores, virtual screening, for structure-based drug design. Not for affinity prediction. |
-| [Digital Brain Skill](muratcankoylan__Agent-Skills-for-Context-Engineering/examples/digital-brain-skill/SKILL.md) | This skill should be used when the user asks to "write a post", "check my voice", "look up contact", "prepare for meeting", "weekly review", "track goals", or mentions personal brand, content creat... |
 | [Dispatching Parallel Agents](dispatching-parallel-agents/SKILL.md) | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
 | [Do And Judge](do-and-judge/SKILL.md) | Execute a task with sub-agent implementation and LLM-as-a-judge verification with automatic retry loop |
 | [Do Competitively](do-competitively/SKILL.md) | Execute tasks through competitive multi-agent generation, multi-judge evaluation, and evidence-based synthesis |
@@ -165,14 +155,12 @@ Artificial intelligence, machine learning, and deep learning.
 | [Entra Agent User](entra-agent-user/SKILL.md) | Create Agent Users in Microsoft Entra ID from Agent Identities, enabling AI agents to act as digital workers with user identity capabilities in Microsoft 365 and Azure environments. |
 | [Error Debugging Multi Agent Review](error-debugging-multi-agent-review/SKILL.md) | Use when working with error debugging multi agent review |
 | [Evaluation](evaluation/SKILL.md) | Build evaluation frameworks for agent systems |
-| [Evaluation](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/evaluation/SKILL.md) | This skill should be used when the user asks to "evaluate agent performance", "build test framework", "measure agent quality", "create evaluation rubrics", or mentions LLM-as-judge, multi-dimension... |
 | [Extracta Ai Automation](extracta-ai-automation/SKILL.md) | Automate Extracta AI tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Fabric Lakehouse](fabric-lakehouse/SKILL.md) | Use this skill to get context about Fabric Lakehouse and its features for software systems and AI-powered functions. It offers descriptions of Lakehouse data components, organization with schemas a... |
 | [Fal Ai](fal-ai/SKILL.md) | Generate images, videos, and audio with fal.ai serverless AI. Use when building AI image generation, video generation, image editing, or real-time AI features. Triggers on fal.ai, fal, AI image gen... |
 | [Fal Image Edit](fal-image-edit/SKILL.md) | AI-powered image editing with style transfer and object removal |
 | [Ffuf Claude Skill](ffuf-claude-skill/SKILL.md) | Web fuzzing with ffuf |
 | [Filesystem Context](filesystem-context/SKILL.md) | This skill should be used when the user asks to "offload context to files", "implement dynamic context discovery", "use filesystem for agent memory", "reduce context window bloat", or mentions file... |
-| [Filesystem Context](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/filesystem-context/SKILL.md) | This skill should be used when the user asks to "offload context to files", "implement dynamic context discovery", "use filesystem for agent memory", "reduce context window bloat", or mentions file... |
 | [Finalize Agent Prompt](finalize-agent-prompt/SKILL.md) | Finalize prompt file using the role of an AI agent to polish the prompt for the end user. |
 | [Find Skills](find-skills/SKILL.md) | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This... |
 | [Finnish Humanizer](finnish-humanizer/SKILL.md) | Detect and remove AI-generated markers from Finnish text, making it sound like a native Finnish speaker wrote it. Use when asked to "humanize", "naturalize", or "remove AI feel" from Finnish text, ... |
@@ -196,7 +184,6 @@ Artificial intelligence, machine learning, and deep learning.
 | [Hierarchical Agent Memory](hierarchical-agent-memory/SKILL.md) | Scoped CLAUDE.md memory system that reduces context token spend. Creates directory-level context files, tracks savings via dashboard, and routes agents to the right sub-context. |
 | [Honest Agent](honest-agent/SKILL.md) | Configure AI coding agents to be honest, objective, and non-sycophantic. Use when the user wants to set up honest feedback, disable people-pleasing behavior, enable objective criticism, or configur... |
 | [Hosted Agents](hosted-agents/SKILL.md) | This skill should be used when the user asks to "build background agent", "create hosted coding agent", "set up sandboxed execution", "implement multiplayer agent", or mentions background agents, s... |
-| [Hosted Agents](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/hosted-agents/SKILL.md) | This skill should be used when the user asks to "build background agent", "create hosted coding agent", "set up sandboxed execution", "implement multiplayer agent", or mentions background agents, s... |
 | [Hosted Agents V2 Py](hosted-agents-v2-py/SKILL.md) | Build hosted agents using Azure AI Projects SDK with ImageBasedHostedAgentDefinition. Use when creating container-based agents in Azure AI Foundry. |
 | [Html To Image Automation](html-to-image-automation/SKILL.md) | Automate Html To Image tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Hypogenic](hypogenic/SKILL.md) | Automated LLM-driven hypothesis generation and testing on tabular datasets. Use when you want to systematically explore hypotheses about patterns in empirical data (e.g., deception detection, conte... |
@@ -208,7 +195,6 @@ Artificial intelligence, machine learning, and deep learning.
 | [Infographics](infographics/SKILL.md) | Create professional infographics using Nano Banana Pro AI with smart iterative refinement. Uses Gemini 3 Pro for quality review. Integrates research-lookup and web search for accurate data. Support... |
 | [Insighto Ai Automation](insighto-ai-automation/SKILL.md) | Automate Insighto AI tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Interleaved Thinking](interleaved-thinking/SKILL.md) | Debug and optimize AI agents by analyzing reasoning traces. Activates on 'debug agent', 'optimize prompt', 'analyze reasoning', 'why did the agent fail', 'improve agent performance', or when diagno... |
-| [Interleaved Thinking](muratcankoylan__Agent-Skills-for-Context-Engineering/examples/interleaved-thinking/SKILL.md) | Debug and optimize AI agents by analyzing reasoning traces. Activates on 'debug agent', 'optimize prompt', 'analyze reasoning', 'why did the agent fail', 'improve agent performance', or when diagno... |
 | [Internal Comms](internal-comms/SKILL.md) | Write internal communications using company formats. Use when writing status reports, leadership updates, company newsletters, FAQs, incident reports, project updates, or any internal communications. |
 | [Internal Comms Anthropic](internal-comms-anthropic/SKILL.md) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal ... |
 | [Judge](judge/SKILL.md) | Launch a sub-agent judge to evaluate results produced in the current conversation |
@@ -235,14 +221,12 @@ Artificial intelligence, machine learning, and deep learning.
 | [Mcp Create Declarative Agent](mcp-create-declarative-agent/SKILL.md) | Skill converted from mcp-create-declarative-agent.prompt.md |
 | [Mcp Deploy Manage Agents](mcp-deploy-manage-agents/SKILL.md) | Skill converted from mcp-deploy-manage-agents.prompt.md |
 | [Memorize](memorize/SKILL.md) | Curates insights from reflections and critiques into CLAUDE.md using Agentic Context Engineering |
-| [Memory Systems](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/memory-systems/SKILL.md) | > |
 | [Mistral Ai Automation](mistral_ai-automation/SKILL.md) | Automate Mistral AI tasks via Rube MCP (Composio): completions, embeddings, fine-tuning, and model management. Always search tools first for current schemas. |
 | [Ml Engineer](ml-engineer/SKILL.md) | Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature engineering, A/B testing, and monitoring. |
 | [Ml Pipeline Workflow](ml-pipeline-workflow/SKILL.md) | Build end-to-end MLOps pipelines from data preparation through model training, validation, and production deployment. Use when creating ML pipelines, implementing MLOps practices, or automating mod... |
 | [Model Recommendation](model-recommendation/SKILL.md) | Analyze chatmode or prompt files and recommend optimal AI models based on task complexity, required capabilities, and cost-efficiency |
 | [Multi Agent Brainstorming](multi-agent-brainstorming/SKILL.md) | Simulate a structured peer-review process using multiple specialized agents to validate designs, surface hidden assumptions, and identify failure modes before implementation. |
 | [Multi Agent Patterns](multi-agent-patterns/SKILL.md) | Design multi-agent architectures for complex tasks. Use when single-agent context limits are exceeded, when tasks decompose naturally into subtasks, or when specializing agents improves quality. |
-| [Multi Agent Patterns](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/multi-agent-patterns/SKILL.md) | This skill should be used when the user asks to "design multi-agent system", "implement supervisor pattern", "create swarm architecture", "coordinate multiple agents", or mentions multi-agent patte... |
 | [Muratcankoylan  Agent Skills For Context Engineering](muratcankoylan__Agent-Skills-for-Context-Engineering/SKILL.md) | A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require e... |
 | [My First Skill](my-first-skill/SKILL.md) | Example skill demonstrating Anthropic SKILL.md format. Load when learning to create skills or testing the OpenSkills loader. |
 | [Nano Banana Pro](nano-banana-pro/SKILL.md) | Generate images with Google's Nano Banana Pro (Gemini 3 Pro Image). Use when generating AI images via Gemini API, creating professional visuals, or building image generation features. Triggers on N... |
@@ -271,7 +255,6 @@ Artificial intelligence, machine learning, and deep learning.
 | [Pragmatic Programmer](pragmatic-programmer/SKILL.md) | Apply meta-principles of software craftsmanship: DRY, orthogonality, tracer bullets, and design by contract. Use when the user mentions "best practices", "pragmatic approach", "broken windows", "tr... |
 | [Prd](prd/SKILL.md) | Generate high-quality Product Requirements Documents (PRDs) for software systems and AI-powered features. Includes executive summaries, user stories, technical specifications, and risk analysis. |
 | [Project Development](project-development/SKILL.md) | This skill should be used when the user asks to "start an LLM project", "design batch pipeline", "evaluate task-model fit", "structure agent project", or mentions pipeline architecture, agent-assis... |
-| [Project Development](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/project-development/SKILL.md) | This skill should be used when the user asks to "start an LLM project", "design batch pipeline", "evaluate task-model fit", "structure agent project", or mentions pipeline architecture, agent-assis... |
 | [Prometheus Configuration](prometheus-configuration/SKILL.md) | Set up Prometheus for comprehensive metric collection, storage, and monitoring of infrastructure and applications. Use when implementing metrics collection, setting up monitoring infrastructure, or... |
 | [Prompt Builder](prompt-builder/SKILL.md) | Guide users through creating high-quality GitHub Copilot prompts with proper structure, tools, and best practices. |
 | [Prompt Caching](prompt-caching/SKILL.md) | Caching strategies for LLM prompts including Anthropic prompt caching, response caching, and CAG (Cache Augmented Generation) Use when: prompt caching, cache prompt, response cache, cag, cache augm... |
@@ -312,7 +295,6 @@ Artificial intelligence, machine learning, and deep learning.
 | [Superpowers Lab](superpowers-lab/SKILL.md) | Lab environment for Claude superpowers |
 | [Synthflow Ai Automation](synthflow-ai-automation/SKILL.md) | Automate Synthflow AI tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Tdd Orchestrator](tdd-orchestrator/SKILL.md) | Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven development practices. |
-| [Template](muratcankoylan__Agent-Skills-for-Context-Engineering/template/SKILL.md) | Template for creating new Agent Skills for context engineering. Use this template when adding new skills to the collection. |
 | [Template Skill](template-skill/SKILL.md) | Replace with description of the skill and when OpenCode should use it. |
 | [Test Prompt](test-prompt/SKILL.md) | Use when creating or editing any prompt (commands, hooks, skills, subagent instructions) to verify it produces desired behavior - applies RED-GREEN-REFACTOR cycle to prompt engineering using subage... |
 | [Test Skill](test-skill/SKILL.md) | Use when creating or editing skills, before deployment, to verify they work under pressure and resist rationalization - applies RED-GREEN-REFACTOR cycle to process documentation by running baseline... |
@@ -320,7 +302,6 @@ Artificial intelligence, machine learning, and deep learning.
 | [Tiledbvcf](tiledbvcf/SKILL.md) | Efficient storage and retrieval of genomic variant data using TileDB. Scalable VCF/BCF ingestion, incremental sample addition, compressed storage, parallel queries, and export capabilities for popu... |
 | [Timelinesai Automation](timelinesai-automation/SKILL.md) | Automate Timelinesai tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Tldr Prompt](tldr-prompt/SKILL.md) | Create tldr summaries for GitHub Copilot files (prompts, agents, instructions, collections), MCP servers, or documentation from URLs and queries. |
-| [Tool Design](muratcankoylan__Agent-Skills-for-Context-Engineering/skills/tool-design/SKILL.md) | This skill should be used when the user asks to "design agent tools", "create tool descriptions", "reduce tool complexity", "implement MCP tools", or mentions tool consolidation, architectural redu... |
 | [Torchdrug](torchdrug/SKILL.md) | PyTorch-native graph neural networks for molecules and proteins. Use when building custom GNN architectures for drug discovery, protein modeling, or knowledge graph reasoning. Best for custom model... |
 | [Traction Eos](traction-eos/SKILL.md) | Implement the Entrepreneurial Operating System (EOS) to align vision and execution across a company. Use when the user mentions "EOS", "V/TO", "quarterly rocks", "Level 10 meetings", "accountabilit... |
 | [Tree Of Thoughts](tree-of-thoughts/SKILL.md) | Execute tasks through systematic exploration, pruning, and expansion using Tree of Thoughts methodology with multi-agent evaluation |
@@ -338,6 +319,6 @@ Artificial intelligence, machine learning, and deep learning.
 | [Wit Ai Automation](wit-ai-automation/SKILL.md) | Automate Wit AI tasks via Rube MCP (Composio). Always search tools first for current schemas. |
 | [Xlsx](xlsx/SKILL.md) | Spreadsheet toolkit (.xlsx/.csv). Create/edit with formulas/formatting, analyze data, visualization, recalculate formulas, for spreadsheet processing and analysis. |
 | [Xlsx Official](xlsx-official/SKILL.md) | Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .... |
-| [Zai Cli](zai-cli/SKILL.md) | | |
+| [Zai Cli](zai-cli/SKILL.md) | \| |
 
 [Back to main README](../../README.md)

@@ -1,8 +1,8 @@
 # Agent Skills Library
 
-The largest open-source collection of agent skills -- 2,652 skills from 48 sources, organized into 34 categories.
+The largest open-source collection of agent skills -- 2,622 skills from 48 sources, organized into 34 categories.
 
-![Total Skills](https://img.shields.io/badge/skills-2%2C652-blue?style=flat-square)
+![Total Skills](https://img.shields.io/badge/skills-2%2C622-blue?style=flat-square)
  ![Categories](https://img.shields.io/badge/categories-34-green?style=flat-square)
  ![Sources](https://img.shields.io/badge/sources-48-orange?style=flat-square)
 
@@ -50,7 +50,7 @@ The largest open-source collection of agent skills -- 2,652 skills from 48 sourc
 | [3d-graphics](skills/3d-graphics/README.md) | 4 | 3D graphics, rendering, and visualization skills |
 | [aerospace](skills/aerospace/README.md) | 2 | Aerospace engineering, flight systems, and space technology |
 | [agents](skills/agents/README.md) | 9 | Agent frameworks, multi-agent systems, and agent orchestration |
-| [ai-ml](skills/ai-ml/README.md) | 333 | Artificial intelligence, machine learning, and deep learning |
+| [ai-ml](skills/ai-ml/README.md) | 314 | Artificial intelligence, machine learning, and deep learning |
 | [animation](skills/animation/README.md) | 1 | Animation, motion design, and keyframe techniques |
 | [architecture](skills/architecture/README.md) | 28 | Software architecture, system design, and design patterns |
 | [automation](skills/automation/README.md) | 806 | Workflow automation, scripting, and process orchestration |
@@ -61,11 +61,11 @@ The largest open-source collection of agent skills -- 2,652 skills from 48 sourc
 | [compliance](skills/compliance/README.md) | 11 | Regulatory compliance, auditing, and governance |
 | [data-science](skills/data-science/README.md) | 17 | Data science, analytics, and statistical computing |
 | [database](skills/database/README.md) | 137 | Databases, data modeling, querying, and storage systems |
-| [design](skills/design/README.md) | 150 | UI/UX design, design systems, and visual design |
+| [design](skills/design/README.md) | 149 | UI/UX design, design systems, and visual design |
 | [devops](skills/devops/README.md) | 160 | DevOps, CI/CD, infrastructure, and cloud operations |
 | [education](skills/education/README.md) | 2 | Educational technology, learning platforms, and courseware |
 | [finance](skills/finance/README.md) | 3 | Financial technology, trading, and accounting |
-| [game-dev](skills/game-dev/README.md) | 210 | Game development, game engines, and interactive media |
+| [game-dev](skills/game-dev/README.md) | 200 | Game development, game engines, and interactive media |
 | [git](skills/git/README.md) | 105 | Git workflows, version control, and repository management |
 | [marketing](skills/marketing/README.md) | 10 | Marketing technology, SEO, and content strategy |
 | [mcp](skills/mcp/README.md) | 2 | Model Context Protocol servers and integrations |
@@ -86,7 +86,7 @@ The largest open-source collection of agent skills -- 2,652 skills from 48 sourc
 
 | Metric | Value |
 |--------|-------|
-| Total skills | 2,652 |
+| Total skills | 2,622 |
 | Categories | 34 |
 | Sources | 48 |
 
